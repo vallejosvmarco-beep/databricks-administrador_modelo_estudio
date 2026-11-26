@@ -1,9 +1,9 @@
 resources:
   jobs:
-    initialize_foundation:
+    initialize:
       name: ${bundle.target}-${bundle.name}-initialize
       tasks:
-        - task_key: create_foundation
+        - task_key: initialize
           sql_task:
             warehouse_id: ${var.warehouse_id}
             file:

@@ -1,5 +1,5 @@
 bundle:
-  name: universal_data_foundation
+  name: databricks-administrador_modelo_estudio
 
 include:
   - resources/*.yml
@@ -10,9 +10,11 @@ variables:
     default: workspace
   schema:
     description: Project schema to create
-    default: project_base
+    default: administrador_modelo_estudio
   warehouse_id:
     description: Existing SQL warehouse ID for initialization
+    lookup:
+      warehouse: Serverless Starter Warehouse
 
 targets:
   dev:

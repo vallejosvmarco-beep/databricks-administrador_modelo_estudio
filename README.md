@@ -1,4 +1,4 @@
-# Universal Databricks Free Edition foundation
+# Administrador Modelo Estudio — Databricks foundation
 
 Reusable GitHub template for a Unity Catalog landing volume and medallion schemas.
 
@@ -16,19 +16,19 @@ Free Edition capabilities and quotas vary. This template uses an **existing** ca
 
 ## Bundle CLI path (where supported)
 
-The bundle includes a SQL initialization job, but its SQL is an **example** with fixed `workspace.project_base` names. Edit `src/initialize.sql` to match your project before deployment. Set a valid existing SQL warehouse ID and authenticate the CLI:
+The bundle includes a SQL initialization job, but its SQL is an **example** with fixed `workspace.administrador_modelo_estudio` names. Edit `src/initialize.sql` to match your project before deployment. Set a valid existing SQL warehouse ID and authenticate the CLI:
 
 ```bash
 databricks bundle validate --var warehouse_id=<SQL_WAREHOUSE_ID>
 databricks bundle deploy --var warehouse_id=<SQL_WAREHOUSE_ID>
-databricks bundle run initialize_foundation --var warehouse_id=<SQL_WAREHOUSE_ID>
+databricks bundle run initialize --var warehouse_id=<SQL_WAREHOUSE_ID>
 ```
 
 `bundle deploy` deploys the job definition; `bundle run` executes initialization. The CLI route depends on an available SQL warehouse and permissions; the notebook route is the recommended fallback.
 
 ## Suggested AI prompt
 
-Read CSV/Parquet files in `/Volumes/workspace/project_base/landing/`, infer schemas, create append-safe bronze Delta tables in `workspace.project_base_bronze`, track source filename and ingestion timestamp, quarantine malformed rows, and explain the generated pipeline before execution. Never delete landing files without approval.
+Read CSV/Parquet files in `/Volumes/workspace/administrador_modelo_estudio/landing/`, infer schemas, create append-safe bronze Delta tables in `workspace.administrador_modelo_estudio_bronze`, track source filename and ingestion timestamp, quarantine malformed rows, and explain the generated pipeline before execution. Never delete landing files without approval.
 
 ## Layout
 

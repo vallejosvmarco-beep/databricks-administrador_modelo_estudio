@@ -1,7 +1,7 @@
 # Databricks notebook source
 # Configure catalog and project name before running.
 CATALOG = 'workspace'
-PROJECT = 'project_base'
+PROJECT = 'administrador_modelo_estudio'
 import re
 for value in (CATALOG, PROJECT):
     if not re.fullmatch(r'[A-Za-z_][A-Za-z0-9_]*', value):
